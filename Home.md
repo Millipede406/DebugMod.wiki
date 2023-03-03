@@ -7,4 +7,5 @@ All these options can be found in `[yourgamedirectory]/UserData/DebugMod.cfg`. C
 
 ## Preferences
 `main_disableFog` - Hides fog in game which gives you full visibility in areas like the bat shrine
+
 `main_improvedScreenshotMode` - Enables pressing F6 to enable improved screenshot mode, which hides the player, all shots, and the cursor
