@@ -6,6 +6,11 @@ For now, I'll just put all the config things in here, but later I might add some
 All these options can be found in `[yourgamedirectory]/UserData/DebugMod.cfg`. Config for other mods can either be found in similar files or in `[yourgamedirectory]/UserData/MelonPreferences.cfg`. If you cannot find the mods preferences in these locations, either the mod doesn't have config, or it is located somewhere else. The mod author will usually specify if this is the case.
 
 ## Preferences
+### Main
 `main_disableFog` - Hides fog in game which gives you full visibility in areas like the bat shrine
 
-`main_improvedScreenshotMode` - Enables pressing F6 to enable improved screenshot mode, which hides the player, all shots, and the cursor
+### Improved Screenshot Mode (Ism)
+`Enable Improved Screenshot Mode` - Enables pressing the F6 key to activate ISM
+`Hide Player` - Hides the player while ISM is active
+`Hide Cursor` - Hides the crosshair while ISM is active
+`Hide Shots` - Hides shots while ISM is active (WARNING! This option is very laggy, and also when you turn ISM off, shots will look a bit weird. There's not much we can do about that one sorry)
