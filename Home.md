@@ -7,7 +7,9 @@ All these options can be found in `[yourgamedirectory]/UserData/DebugMod.cfg`. C
 
 ## Preferences
 ### Main
-`main_disableFog` - Hides fog in game which gives you full visibility in areas like the bat shrine
+`Disable Fog` - Hides fog in game which gives you full visibility in areas like the bat shrine
+
+`Enable Invulnerability Controls` - Allows you to press `I` to toggle invulnerability. Invulnerability disables all damage and negative ailments.
 
 ### Improved Screenshot Mode (Ism)
 `Enable Improved Screenshot Mode` - Enables pressing the F6 key to activate ISM
