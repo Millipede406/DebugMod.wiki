@@ -11,6 +11,9 @@ All these options can be found in `[yourgamedirectory]/UserData/DebugMod.cfg`. C
 
 ### Improved Screenshot Mode (Ism)
 `Enable Improved Screenshot Mode` - Enables pressing the F6 key to activate ISM
+
 `Hide Player` - Hides the player while ISM is active
+
 `Hide Cursor` - Hides the crosshair while ISM is active
+
 `Hide Shots` - Hides shots while ISM is active (WARNING! This option is very laggy, and also when you turn ISM off, shots will look a bit weird. There's not much we can do about that one sorry)
